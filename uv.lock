@@ -38,24 +38,6 @@ wheels = [
 ]
 
 [[package]]
-name = "arpeggio"
-version = "2.0.2"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/12/c4/516bb54456f85ad1947702ea4cef543a59de66d31a9887dbc3d9df36e3e1/Arpeggio-2.0.2.tar.gz", hash = "sha256:c790b2b06e226d2dd468e4fbfb5b7f506cec66416031fde1441cf1de2a0ba700", size = 766643, upload-time = "2023-07-09T12:30:04.737Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/f7/4f/d28bf30a19d4649b40b501d531b44e73afada99044df100380fd9567e92f/Arpeggio-2.0.2-py2.py3-none-any.whl", hash = "sha256:f7c8ae4f4056a89e020c24c7202ac8df3e2bc84e416746f20b0da35bb1de0250", size = 55287, upload-time = "2023-07-09T12:30:01.87Z" },
-]
-
-[[package]]
-name = "attrs"
-version = "25.3.0"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/5a/b0/1367933a8532ee6ff8d63537de4f1177af4bff9f3e829baf7331f595bb24/attrs-25.3.0.tar.gz", hash = "sha256:75d7cefc7fb576747b2c81b4442d4d4a1ce0900973527c011d1030fd3bf4af1b", size = 812032, upload-time = "2025-03-13T11:10:22.779Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/06/bb80f5f86020c4551da315d78b3ab75e8228f89f0162f2c3a819e407941a/attrs-25.3.0-py3-none-any.whl", hash = "sha256:427318ce031701fea540783410126f03899a97ffc6f61596ad581ac2e40e3bc3", size = 63815, upload-time = "2025-03-13T11:10:21.14Z" },
-]
-
-[[package]]
 name = "certifi"
 version = "2026.10.19"
 source = { registry = "https://pypi.org/simple" }
@@ -436,19 +418,6 @@ wheels = [
 ]
 
 [[package]]
-name = "parver"
-version = "0.5"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "arpeggio" },
-    { name = "attrs" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/cc/e5/1c774688a90f0b76e872e30f6f1ba3f5e14056cd0d96a684047d4a986226/parver-0.5.tar.gz", hash = "sha256:b9fde1e6bb9ce9f07e08e9c4bea8d8825c5e78e18a0052d02e02bf9517eb4777", size = 26908, upload-time = "2023-10-03T21:06:54.506Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/0f/4c/f98024021bef4d44dce3613feebd702c7ad8883f777ff8488384c59e9774/parver-0.5-py3-none-any.whl", hash = "sha256:2281b187276c8e8e3c15634f62287b2fb6fe0efe3010f739a6bd1e45fa2bf2b2", size = 15172, upload-time = "2023-10-03T21:06:52.796Z" },
-]
-
-[[package]]
 name = "protobuf"
 version = "5.29.6"
 source = { registry = "https://pypi.org/simple" }
@@ -514,18 +483,18 @@ wheels = [
 
 [[package]]
 name = "pulumi-eks"
-version = "4.6.0"
+version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "parver" },
+    { name = "packaging" },
     { name = "pulumi" },
     { name = "pulumi-aws" },
     { name = "pulumi-kubernetes" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b4/60/496d0a43a76bbaebbbb71ac8bb9abb77b9d3e9e60ec59be4cfac3f667871/pulumi_eks-4.6.0.tar.gz", hash = "sha256:20761388367d116fb19e657672b1a4c364fdcaa5f62f323d6ca7d8d60d624356", size = 91753, upload-time = "2026-11-12T16:03:16.223Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/04/92/357f93e5888408eb976b5d951f6c3e9eb8d7eb5081c6eb725ffee814a028/pulumi_eks-4.7.0.tar.gz", hash = "sha256:74b8003bb68ff8c6d23ea2caf0a7973ff7651b9c8ab097da765689f562a3ca83", size = 91769, upload-time = "2026-12-10T20:58:35.011Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/60/05/9580418c218795f57ec861b71d7280de9e3759fba3412ce4fbaf4a7702c0/pulumi_eks-4.6.0-py3-none-any.whl", hash = "sha256:8e72a23e23fbb5ab6ffd1f88c854dadf7fa41147e6489dc248666f35bbd77587", size = 100754, upload-time = "2026-11-12T16:03:14.481Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/5b/0c7580c09a383c13f5cd4a6022d4220d72613eb628c01299b145974aa7c0/pulumi_eks-4.7.0-py3-none-any.whl", hash = "sha256:044ca267603987ad11bb2384cd58051431b0fe2040b74fe641e594cba818fc17", size = 100799, upload-time = "2026-12-10T20:58:33.613Z" },
 ]
 
 [[package]]
