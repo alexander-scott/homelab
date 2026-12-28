@@ -483,7 +483,7 @@ wheels = [
 
 [[package]]
 name = "pulumi-eks"
-version = "4.7.0"
+version = "4.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
@@ -492,9 +492,9 @@ dependencies = [
     { name = "pulumi-kubernetes" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/04/92/357f93e5888408eb976b5d951f6c3e9eb8d7eb5081c6eb725ffee814a028/pulumi_eks-4.7.0.tar.gz", hash = "sha256:74b8003bb68ff8c6d23ea2caf0a7973ff7651b9c8ab097da765689f562a3ca83", size = 91769, upload-time = "2026-12-10T20:58:35.011Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/c7/f362e044b9e9e763e38a704989fea9cc59f864186ca38ea3a03bfb34c7bc/pulumi_eks-4.8.0.tar.gz", hash = "sha256:374857541186e65652870d560590606f72009e025a0968cbabc8cbe59d0e83ad", size = 91775, upload-time = "2026-12-24T20:53:02.546Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a3/5b/0c7580c09a383c13f5cd4a6022d4220d72613eb628c01299b145974aa7c0/pulumi_eks-4.7.0-py3-none-any.whl", hash = "sha256:044ca267603987ad11bb2384cd58051431b0fe2040b74fe641e594cba818fc17", size = 100799, upload-time = "2026-12-10T20:58:33.613Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/f6/75b3883399af78740cfaca04cc96aeb190cc692a0f561734cd35feaea5be/pulumi_eks-4.8.0-py3-none-any.whl", hash = "sha256:768ccae2e9f76ac60cddd4f05a9a90110a5d765c057d0e8d818e035b8b16a4bb", size = 100798, upload-time = "2026-12-24T20:53:01.422Z" },
 ]
 
 [[package]]
